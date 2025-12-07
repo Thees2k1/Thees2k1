@@ -1,16 +1,33 @@
 ## Hi there 👋
 
-<!--
-**Thees2k1/Thees2k1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm Thees — a developer focusing on **Flutter mobile apps** and **2D game development**.  
+I enjoy exploring architecture, state management, and building interactive experiences that run smoothly across devices.
 
-Here are some ideas to get you started:
+### 🚀 What I'm Working On
+- Developing a **2D farm simulation game** using Flutter, Bonfire, and Tiled  
+- Building cross-platform apps and experimenting with mobile architecture patterns (BLoC, Clean Architecture)
 
-- 🔭 I’m currently working on game development
-- 🌱 I’m currently learning mathemathic concepts & object oriented programming
-- 👯 I’m looking to collaborate on any mobile device oriented project especially mobile game 
-- 🤔 I’m looking for help with coding techniques & best practices
-- 💬 Ask me about mobile software development
-- 📫 How to reach me: 
-  - gmail: tongnguyenthe@gmail.com
-  - linkedin: www.linkedin.com/in/the-nguyen-tong
--->
+### 📚 What I'm Learning
+- Game programming concepts (physics, object collisions, rendering loops)  
+- Advanced Flutter techniques: animations, adaptive UI, testing, and integrations  
+- Clean architecture, design patterns, and backend integrations
+
+### 🧰 Tech & Tools I Use
+- **Flutter / Dart**, Flame / Bonfire  
+- **Firebase**, REST APIs, WebSockets  
+- **ReactJS**, Express, PostgreSQL, Redis (from previous full-stack experience)  
+- VSCode + Copilot, Postman, TablePlus, Figma, Docker  
+
+### 🤝 Collaboration
+I'm open to collaborating on:
+- Mobile apps (Flutter)  
+- 2D games  
+- Tools, UI kits, or experimental projects  
+
+### 💬 Ask Me About
+Flutter development, state management, architecture patterns, or starting with game development on mobile.
+
+### 📫 Reach Me
+- Gmail: **tongnguyenthe@gmail.com**  
+- LinkedIn: **https://www.linkedin.com/in/the-tong**
+
